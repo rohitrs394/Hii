@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nova Assistant</string>
+    <string name="accessibility_service_description">Nova Assistant uses accessibility services to help you navigate, perform gestures, and interact with your screen automatically.</string>
+</resources>
